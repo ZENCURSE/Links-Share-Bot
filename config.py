@@ -5,16 +5,16 @@ import logging
 from logging.handlers import RotatingFileHandler
 
 # Recommended
-TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "")
-APP_ID = int(os.environ.get("APP_ID", ""))
-API_HASH = os.environ.get("API_HASH", "")
+TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "8708883620:AAHkLGEbXUvwOHzKBTXh1mDmwqS7s-UEnAI")
+APP_ID = int(os.environ.get("APP_ID", "28864343"))
+API_HASH = os.environ.get("API_HASH", "50f2a1b19f0fd9d50da2241c7c0cda40")
 
 # Main
 OWNER_ID = int(os.environ.get("OWNER_ID", "6426143861"))
 PORT = os.environ.get("PORT", "8080")
 
 # Database
-DB_URL = os.environ.get("DB_URL", "")
+DB_URL = os.environ.get("DB_URL", "mongodb+srv://newsudo:786780@cluster0.pbiae8a.mongodb.net/?appName=Cluster0")
 DB_NAME = os.environ.get("DB_NAME", "Cluster0")
 
 #Auto approve 
@@ -27,10 +27,10 @@ TG_BOT_WORKERS = int(os.environ.get("TG_BOT_WORKERS", "40"))
 #--- ---- ---- --- --- --- - -- -  - - - - - - - - - - - --  - -
 
 # Start pic
-START_PIC = "https://i.ibb.co/NgDPVg0z/8cc6914ebc13.jpg"
-START_IMG = "https://i.ibb.co/NgDPVg0z/8cc6914ebc13.jpg"
+START_PIC = "https://i.ibb.co/hJCtFL1w/file-1603.jpg"
+START_IMG = "https://i.ibb.co/hJCtFL1w/file-1603.jpg"
 # Messages
-START_MSG = os.environ.get("START_MESSAGE", "<b>ᴡᴇʟᴄᴏᴍᴇ ᴛᴏ ᴛʜᴇ ᴀᴅᴠᴀɴᴄᴇᴅ ʟɪɴᴋs sʜᴀʀɪɴɢ ʙᴏᴛ. ᴡɪᴛʜ ᴛʜɪs ʙᴏᴛ, ʏᴏᴜ ᴄᴀɴ sʜᴀʀᴇ ʟɪɴᴋs ᴀɴᴅ ᴋᴇᴇᴘ ʏᴏᴜʀ ᴄʜᴀɴɴᴇʟs sᴀғᴇ ғʀᴏᴍ ᴄᴏᴘʏʀɪɢʜᴛ ɪssᴜᴇs.\n\n<blockquote>‣ ᴍᴀɪɴᴛᴀɪɴᴇᴅ ʙʏ : <a href='https://t.me/CodeRips'>Code Rips🐈‍⬛ </a></blockquote></b>")
+START_MSG = os.environ.get("START_MESSAGE", "<b>ᴡᴇʟᴄᴏᴍᴇ ᴛᴏ ᴛʜᴇ ᴀᴅᴠᴀɴᴄᴇᴅ ʟɪɴᴋs sʜᴀʀɪɴɢ ʙᴏᴛ. ᴡɪᴛʜ ᴛʜɪs ʙᴏᴛ, ʏᴏᴜ ᴄᴀɴ sʜᴀʀᴇ ʟɪɴᴋs ᴀɴᴅ ᴋᴇᴇᴘ ʏᴏᴜʀ ᴄʜᴀɴɴᴇʟs sᴀғᴇ ғʀᴏᴍ ᴄᴏᴘʏʀɪɢʜᴛ ɪssᴜᴇs.\n\n<blockquote>‣ ᴍᴀɪɴᴛᴀɪɴᴇᴅ ʙʏ : <a href='https://t.me/CodeRips'>Code Rips🕷️</a></blockquote></b>")
 HELP = os.environ.get("HELP_MESSAGE", "<b><blockquote expandable>» Creator: <a href=https://t.me/ZENCURSE>ZENCURSE</a>\n» Our Community: <a href=https://t.me/CodeRips>CodeRips Network</a>\n» Anime Channel: <a href=https://t.me/ANIME_VERSE_IN_TAMIL>ANIMEVERSE</a>\n» Ani Network Tamil: <a href=https://t.me/ANI_NETWORK_TAMIL>Ani Network Tamil</a>\n» Developer: <a href=https://t.me/ZENCURSE>Zen Developer🧑‍💻</a></b>")
 ABOUT = os.environ.get("ABOUT_MESSAGE", "<b><blockquote expandable>This bot is developed by Zencurse (@ZENCURSE) to securely share Telegram channel links with temporary invite links, protecting your channels from copyright issues.</b>")
 
